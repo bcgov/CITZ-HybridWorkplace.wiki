@@ -21,3 +21,6 @@ If you have an existing key using the 'id_ed25519' name, you will have to create
 7. **Copy the public key** to clipboard using `clip < id_ed25519.pub`
 8. In your **GitHub account settings**, open the **'SSH and GPG keys'** tab and add a **'New SSH Key'**
 9. **Paste your public key** that you just copied to clipboard, title the key, and click **'Add New Key'**
+
+## Running The Application (Docker Installation)
+**TODO**
