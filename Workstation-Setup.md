@@ -1,4 +1,14 @@
+## Start Here
+This section will help you set up your workstation to run and work on the application.
+
+**Download the following programs:**
+1. **Git Bash** within the Git Installer from [download links here](https://git-scm.com/downloads).
+2. **Docker Desktop** (Create and select free account) from [download link here](https://www.docker.com/get-started/).
+
+Create a [GitHub](https://github.com/) account if you don't already have one. 
+
 ## Cloning the GitHub Repo
+[Find the original GitHub documentation here.](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 1. In the GitHub Repo, click on the green **'Code'** button and **copy the SSH URL**
 2. Open **Git Bash**
 3. Create and/or change into a new directory where you want the repository
@@ -22,5 +32,5 @@ If you have an existing key using the 'id_ed25519' name, you will have to create
 8. In your **GitHub account settings**, open the **'SSH and GPG keys'** tab and add a **'New SSH Key'**
 9. **Paste your public key** that you just copied to clipboard, title the key, and click **'Add New Key'**
 
-## Running The Application (Docker Installation)
+## Running The Application (Docker Setup)
 TODO
