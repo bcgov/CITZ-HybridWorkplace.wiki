@@ -28,3 +28,16 @@ Stash changes and add to new branch. Lets say you were on the main branch, didn'
 `git stash`  
 `git checkout -b <different-branch>`  
 `git stash pop`
+
+## Docker
+
+Build a single docker image based on the Dockerfile within your current directory. Then run the container.  
+`docker build -t <container-name> .`  
+`docker run <container-name>`
+
+Stop and remove containers, networks, images, and volumes. Then create and run all containers.  
+`docker-compose down -v`  
+`docker-compose up --build`
+
+
+
