@@ -25,6 +25,6 @@ Restore _\<file\>_ after making changes to it within a branch. Lets say you chan
 `git restore <file>`
 
 Stash changes and add to new branch. Lets say you were on the main branch, didn't realize it, and made some changes. This set of commands allows you to pull the changes you made in main into a stash, create and/or switch to another branch, and then paste those changes into the new branch.  
-`git stash`
-`git checkout -b <different-branch>`
+`git stash`  
+`git checkout -b <different-branch>`  
 `git stash pop`
