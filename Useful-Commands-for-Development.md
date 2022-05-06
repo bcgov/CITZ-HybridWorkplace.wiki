@@ -41,8 +41,8 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 
 ## MongoDB Container Shell
 
-Open the mongodb container's bash shell 
+Open the mongodb container's bash shell  
 `docker-compose exec -it mongodb bash`
 
-Open mongo shell and authenticate
+Open mongo shell and authenticate  
 `mongo -u admin -p admin`
