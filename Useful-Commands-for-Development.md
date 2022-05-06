@@ -39,5 +39,10 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 `docker-compose down -v`  
 `docker-compose up --build`
 
+## MongoDB Container Shell
 
+Open the mongo shell for the mongodb container  
+`docker-compose exec -it mongodb mongo`
 
+Authenticate with \<username\> and \<password\>  
+`db.auth(<username>, <password>);`
