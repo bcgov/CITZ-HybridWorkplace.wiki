@@ -24,11 +24,6 @@ e.g. `git commit -m "Added Dockerfile to app/server (api)"`
 Restore _\<file\>_ after making changes to it within a branch. Lets say you changed something that broke everything and you forgot how the file was before you made changes. This command will revert the changes you made on that file.  
 `git restore <file>`
 
-Stash changes and add to new branch. Lets say you were on the main branch, didn't realize it, and made some changes. This set of commands allows you to pull the changes you made in main into a stash, create and/or switch to another branch, and then paste those changes into the new branch.  
-`git stash`  
-`git checkout -b <different-branch>`  
-`git stash pop`
-
 ## Docker
 
 Build a single docker image based on the Dockerfile within your current directory. Then run the container.  
