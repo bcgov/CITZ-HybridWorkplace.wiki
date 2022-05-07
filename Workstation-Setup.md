@@ -53,6 +53,8 @@ This guide is only for the **Visual Studio Code IDE**. The combination of [ESLin
 2. Use shortcut **CTRL + ','** to open settings and search for **'Prettier'**.
 3. Ensure **'Prettier: Semi'** is **selected**, **'Prettier: Tab Width'** is **2**, and **'Prettier: Use Tabs'** is **selected**.
 4. Search for **'Editor: Format On Save'** and make sure it is **selected**.
+5. Use shortcut **CTRL + SHIFT + P** and search **'Format Document'**, select **'Prettier'**.
+6. You may need to adjust your tab or line spacing options, this can be found by opening a file and clicking on the **'Spaces**' or **'Tabs'** button in the blue bar at the bottom of the window.
 
 That's it! The rest of the configuration is already set within the repository.
 
