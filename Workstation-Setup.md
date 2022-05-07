@@ -7,12 +7,14 @@ This section will help you set up your workstation to run and work on the applic
 
 Create a [GitHub](https://github.com/) account if you don't already have one. 
 
+
 ## Cloning the GitHub Repo
 [Find the original GitHub documentation here.](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 1. In the GitHub Repo, click on the green **'Code'** button and **copy the SSH URL**
 2. Open **Git Bash**
 3. Create and/or change into a new directory where you want the repository
 4. **Clone the repo** using `git clone <url>` where <url> is replace with the copied URL from step 1
+
 
 ## Setting Up an SSH Connection to the GitHub Repo
 [Find the original GitHub documentation here.](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
@@ -31,6 +33,29 @@ If you have an existing key using the 'id_ed25519' name, you will have to create
 7. **Copy the public key** to clipboard using `clip < id_ed25519.pub`
 8. In your **GitHub account settings**, open the **'SSH and GPG keys'** tab and add a **'New SSH Key'**
 9. **Paste your public key** that you just copied to clipboard, title the key, and click **'Add New Key'**
+
+
+## VSCode Desktop Shortcut to Repository
+
+This is a desktop shortcut for Windows 10, that will open VSCode with the repository loaded in your file explorer.
+
+1. Create a shortcut to VSCode.
+2. Right click > properties.
+3. In the target field, add a space, then within double quotes add the path to your clone of the repository.  
+E.g. target field: `"C:\Users\12505\AppData\Local\Programs\Microsoft VS Code\Code.exe" "C:\Users\12505\BcGov\CITZ-HybridWorkplace"`
+
+
+## VSCode Setup for ESLint, Prettier & Airbnb Style Guide
+
+This guide is only for the **Visual Studio Code IDE**. The combination of [ESLint](https://eslint.org/docs/user-guide/getting-started), [Prettier](https://prettier.io/docs/en/index.html) and the [Airbnb Style Guide](https://airbnb.io/javascript/react/) assist in the formatting of code.
+
+1. Select **View > Extensions** the top navigation bar of VSCode, install **ESLint** and **Prettier**.
+2. Use shortcut **CTRL + ','** to open settings and search for **'Prettier'**.
+3. Ensure **'Prettier: Semi'** is **selected**, **'Prettier: Tab Width'** is **2**, and **'Prettier: Use Tabs'** is **selected**.
+4. Search for **'Editor: Format On Save'** and make sure it is **selected**.
+
+That's it! The rest of the configuration is already set within the repository.
+
 
 ## Running The Application (Docker Setup)
 TODO
