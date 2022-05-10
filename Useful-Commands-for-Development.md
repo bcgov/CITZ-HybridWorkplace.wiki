@@ -36,7 +36,7 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 
 ## MongoDB Container Shell
 
-In Docker Desktop, open the CLI in the mongodb container and type the following to authenticate into the database  
+In Docker Desktop, open the CLI in the mongodb container and type the following to authenticate into the mongo shell  
 `mongo -u admin -p admin`
 
 Switch the database to 'TheNeighborhood'  
