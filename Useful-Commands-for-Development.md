@@ -36,8 +36,14 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 
 ## MongoDB Container Shell
 
-Open the mongodb container's bash shell  
-`docker-compose exec -it mongodb bash`
-
-Open mongo shell and authenticate  
+In Docker Desktop, open the CLI in the mongodb container and type the following to authenticate into the database  
 `mongo -u admin -p admin`
+
+Switch the database to 'TheNeighborhood'  
+`use TheNeighborhood`
+
+Show collections within the database
+`show collections`
+
+Show documents within the 'user-data' collection  
+`db.getCollection('user-data').find().pretty()`
