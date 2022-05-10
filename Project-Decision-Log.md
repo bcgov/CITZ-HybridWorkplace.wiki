@@ -129,7 +129,7 @@ Our team chose Adobe XD because it is easier to learn and use, and for a short 4
 ### Sources
 https://www.uxmatters.com/mt/archives/2020/05/review-figma-versus-adobe-xd-part-1.php
 
-### 5) Class Components vs Functional Components
+## 5) Class Components vs Functional Components
 ### Background
 React components can be written in two different forms:
 * Functional Components
