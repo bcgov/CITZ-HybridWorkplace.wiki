@@ -42,7 +42,7 @@ In Docker Desktop, open the CLI in the mongodb container and type the following 
 Switch the database to 'TheNeighborhood'  
 `use TheNeighborhood`
 
-Show collections within the database
+Show collections within the database  
 `show collections`
 
 Show documents within the 'user-data' collection  
