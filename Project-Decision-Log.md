@@ -162,3 +162,7 @@ Both functional and class components offer the same functionality and performanc
 
 ### Conclusion
 For this project we have decided to go with functional components. They provide a simple and concise syntax which will be tremendously beneficial. The deprecation of class components is another major reason to step away from them. Thankfully, in the event of refactoring components from class to functional, conversion is relatively easy.
+
+### Sources
+https://www.geeksforgeeks.org/differences-between-functional-components-and-class-components-in-react/#:~:text=Functional%20Components-,Class%20Components,method%20used%20in%20functional%20components.
+https://www.twilio.com/blog/react-choose-functional-components
