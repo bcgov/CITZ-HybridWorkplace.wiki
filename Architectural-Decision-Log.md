@@ -205,9 +205,9 @@ This Report Chooses the state management system we are using in our code
 Redux is a hard to learn and understand tool that requires a lot of boiler plate code to run, however since we will potentially be using a lot of data, it is a good system to use to manage state. Using Redux will make our code maintainable and easier to debug. 
 
 ### Sources 
-[When to choose Redux](https://blog.boardinfinity.com/working-with-redux-pros-and-cons/)
-[Why Choose Redux](https://blog.logrocket.com/why-use-redux-reasons-with-clear-examples-d21bffd5835/)
-[Don't use Redux](https://orgler.medium.com/dont-use-redux-9e23b5381291#:~:text=What%20I%20Hate%20About%20Redux,result%20in%20small%20code%20changes.)
+[When to choose Redux](https://blog.boardinfinity.com/working-with-redux-pros-and-cons/)  
+[Why Choose Redux](https://blog.logrocket.com/why-use-redux-reasons-with-clear-examples-d21bffd5835/)  
+[Don't use Redux](https://orgler.medium.com/dont-use-redux-9e23b5381291#:~:text=What%20I%20Hate%20About%20Redux,result%20in%20small%20code%20changes.)  
 
 ### Documentation
 
