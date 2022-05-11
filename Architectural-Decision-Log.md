@@ -213,8 +213,7 @@ Redux is a hard to learn and understand tool that requires a lot of boiler plate
 
 [tips](https://github.com/kkk987/mern-documentation)
 
-
-## Class Components vs Functional Components
+# Class Components vs Functional Components
 ### Background
 React components can be written in two different forms:
 * Functional Components
