@@ -1,4 +1,4 @@
-This page is to document valuable learning resources such as videos, diagrams or articles.
+This page is to document valuable learning resources such as videos, repositories or articles.
 
 ## Docker
 
