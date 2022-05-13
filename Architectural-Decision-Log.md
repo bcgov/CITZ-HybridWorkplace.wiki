@@ -252,36 +252,85 @@ https://www.geeksforgeeks.org/differences-between-functional-components-and-clas
 https://www.twilio.com/blog/react-choose-functional-components
 
 
-# Testing Decision - Jest/Cucumber/Mocha
+# Testing Framework Choice
+
 ### Background
-This report compares testing frameworks and there various syntaxes
-### Cucumber & Gherkin 
+This decision was intended to select the most appropriate option for testing frameworks. 
+The following frameworks were considered:
+ * React Testing Library/Jest
+ * Cucumber/Gherkin
+ * Mocha/Chai
+
+### React Testing Library/Jest
+#### Description
+The React Testing Library is a very light-weight solution for testing React components. It provides light utility functions on top of `react-dom` and `react-dom/test-utils`. It works with DOM nodes and uses Jest as its assertion library.
+
 #### Pros
-- Gherkin provides easy to read syntax for understanding the tests
-- Is a Behavioural Driven Test Framework, which makes user scenarios easier to understand
+ * Documentation is plentiful and easy to find.
+ * Many available extensions.
+ * Jest is already built in to the React Testing Library.
+ * Monitors code for changes and re-runs tests where necessary.
 
 #### Cons
-- Each gherkin scenario needs supporting cucumber functions
-- path finding is too abstract
+ * Testing may be slower than some other methods.
+ * More repetitive code in testing.
 
-### Mocha & Chai
+### Cucumber/Gherkin
+#### Description
+A testing tool that encourages Behaviour-Driven Development (BDD). Test portions are written in step definition files. These portions are then called with the appropriate info through feature files, which are written in the English-like Gherkin syntax.
+
 #### Pros
-- Tests run very fast, noticeably faster than the other two frameworks
-- Startup time is significantly less 
-- Mocha is lightweight and allows the use of any assertion library
-- Mocha is very customizable
-- Has asynchronous testing, which would be helpful for user simulation 
-- Has test coverage reports
-- Has simple API testing
-- Many developers use Mocha & Chai for React testing
-- Has many resources for checking errors and issues with coding
+ * Gherkin syntax provides clear statements that are easy to translate from user stories. (BDD)
+ * Given, When, Then statements allow for reusable code if created properly.
+ * Excels with end-to-end testing of applications.
 
-#### Cons 
-- Test coverage reports are hard to understand 
-- Needs extra libraries to be installed
-- Needs libraries to create mocks, code coverage reports and snapshot testing
-- Mocha does not come with the React package
+#### Cons
+ * Additional layer of Gherkin .feature files results in extra effort spent in maintaining the framework.
+ * More time intensive.
+ * Technical testing scripts are still needed for the .feature files to work.
+ * Found difficulty in testing React elements with Cucumber.
 
+### Mocha/Chai
+#### Description
+Mocha is a feature-rich JavaScript test framework running on [Node.js](https://nodejs.org/) and in the browser. Mocha tests run serially, allowing for flexible and accurate reporting, while mapping uncaught exceptions to the correct test cases.
+
+#### Pros
+- Tests run very fast, noticeably faster than the other two frameworks.
+- Startup time is significantly less.
+- Mocha is lightweight and allows the use of any assertion library.
+- Mocha is very customizable.
+- Has asynchronous testing, which would be helpful for user simulation.
+- Has simple API testing.
+- Many developers use Mocha & Chai for React testing.
+- Has many resources for checking errors and issues with coding.
+
+#### Cons
+- Test coverage reports are harder to understand.
+- Needs extra libraries to be installed.
+- Needs libraries to create mocks, code coverage reports and snapshot testing.
+- Mocha does not come with the React package.
+
+### Comparison
+#### Readability
+The Gherkin syntax provided with Cucumber is by far the most legible for both technical and non-technical staff. 
+The tests using Jest and Mocha/Chai are also capable of being easily read when good descriptions are used in the testing messages, but this does require extra diligence. 
+
+#### Compatibility
+Jest was a clear favourite here. With the Reach Testing Library, it was the only framework that easily allowed access to the React environment and provided simple way to render the page elements.
+Cucumber was never able to achieve this. It may be possible, but we were not able to correctly render the page in a Cucumber framework.
+Mocha allowed rendering, but it required extra steps.
+
+#### Ease of Access
+Both the React Testing Library/Jest and Mocha/Chai had extensive documentation and available resources online. 
+Documentation on Cucumber was much more sparse, and we found it more difficult to find examples using React and JavaScript.
+
+### Conclusion
+The ease of access, existing knowledge base, and integration with the React environment have led us to select the React Testing Library/Jest as our testing framework. Its existing integration with the React environment was a major deciding factor, as was the ease with which it allowed for testing of React components. 
+
+### Sources
+ * [React Testing Library](https://testing-library.com/docs/)
+ * [Cucumber/Gherkin](https://cucumber.io/docs/guides/overview/)
+ * [Mocha/Chai](https://mochajs.org/)
 
 
 
