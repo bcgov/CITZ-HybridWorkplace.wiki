@@ -7,7 +7,15 @@ This page is to document valuable learning resources such as videos, repositorie
 
 [Dockercon 2022 "Node.js in Docker examples" by Bret Fisher (GitHub Repo)](https://github.com/BretFisher/nodejs-rocks-in-docker)
 
-## React
+## GitHub
+
+[5 Ways to DevOps-ify your App - Github Actions Tutorial (YouTube)](https://www.youtube.com/watch?v=eB0nUzAI7M8)  
+Learn how to build CI/CD pipelines and other awesome DevOps workflows to automate your software development process. 
+
+## Frontend
+
+[Nginx Explained in 100 Seconds (YouTube)](https://www.youtube.com/watch?v=JKxlsvZXG7c)  
+NGIИX, is a web server that can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache.
 
 ### JWT (Json Web Token) Authentication
 [How To Use JSON Web Tokens (JWTs) in Express.js](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
