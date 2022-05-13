@@ -251,3 +251,23 @@ For this project we have decided to go with functional components. They provide 
 https://www.geeksforgeeks.org/differences-between-functional-components-and-class-components-in-react/#:~:text=Functional%20Components-,Class%20Components,method%20used%20in%20functional%20components
 https://www.twilio.com/blog/react-choose-functional-components
 
+
+# Testing Decision - Jest/Cucumber/Mocha
+### Background
+This report compares testing frameworks and there various syntaxes
+### Cucumber and Gherkin 
+#### Pros
+- 
+
+#### Cons 
+- Does not support foreign keys
+
+
+### Mocha and Chai
+#### Pros
+
+### Comparison
+Overall
+### Conclusion
+
+
