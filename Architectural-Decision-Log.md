@@ -255,19 +255,31 @@ https://www.twilio.com/blog/react-choose-functional-components
 # Testing Decision - Jest/Cucumber/Mocha
 ### Background
 This report compares testing frameworks and there various syntaxes
-### Cucumber and Gherkin 
+### Cucumber & Gherkin 
 #### Pros
+- Gherkin provides easy to read syntax for understanding the tests
+- Is a Behavioural Driven Test Framework, which makes user scenarios easier to understand
+
+#### Cons
+- Each gherkin scenario needs supporting cucumber functions
+- path finding is too abstract
+
+### Mocha & Chai
+#### Pros
+- Tests run very fast, noticeably faster than the other two frameworks
+- 
+#### Cons 
 - 
 
-#### Cons 
-- Does not support foreign keys
-
-
-### Mocha and Chai
+### Jest
 #### Pros
+- 
+#### Cons 
+- 
+
 
 ### Comparison
-Overall
+Overall each testing framework excelled in at least one category. For Mocha & chai it was speed, for Jest in was compatibility and for cucumber & gherkin, it was readability.
 ### Conclusion
 
 
