@@ -282,15 +282,6 @@ This report compares testing frameworks and there various syntaxes
 - Needs libraries to create mocks, code coverage reports and snapshot testing
 - Mocha does not come with the React package
 
-### Jest
-#### Pros
-- 
-#### Cons 
-- 
 
-
-### Comparison
-Overall each testing framework excelled in at least one category. For Mocha & chai it was speed, for Jest in was compatibility and for cucumber & gherkin, it was readability.
-### Conclusion
 
 
