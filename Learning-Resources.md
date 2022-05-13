@@ -17,12 +17,12 @@ Learn how to build CI/CD pipelines and other awesome DevOps workflows to automat
 [Nginx Explained in 100 Seconds (YouTube)](https://www.youtube.com/watch?v=JKxlsvZXG7c)  
 NGIИX, is a web server that can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache.
 
-### JWT (Json Web Token) Authentication
-[How To Use JSON Web Tokens (JWTs) in Express.js](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
-
-### Redux (State Management)
-[Redux for Beginners - React Redux Tutorial (YouTube)](https://www.youtube.com/watch?v=CVpUuw9XSjY)
+[Redux for Beginners - React Redux Tutorial (YouTube)](https://www.youtube.com/watch?v=CVpUuw9XSjY)  
+State Management - It lets your React components read data from a Redux store, and dispatch actions to the store to update state.
 
 ## Express + Node.JS
+
+[How To Use JSON Web Tokens (JWTs) in Express.js](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)  
+JWTs are used as a secure way to authenticate users and share information.
 
 ## Mongo
