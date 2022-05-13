@@ -267,9 +267,20 @@ This report compares testing frameworks and there various syntaxes
 ### Mocha & Chai
 #### Pros
 - Tests run very fast, noticeably faster than the other two frameworks
-- 
+- Startup time is significantly less 
+- Mocha is lightweight and allows the use of any assertion library
+- Mocha is very customizable
+- Has asynchronous testing, which would be helpful for user simulation 
+- Has test coverage reports
+- Has simple API testing
+- Many developers use Mocha & Chai for React testing
+- Has many resources for checking errors and issues with coding
+
 #### Cons 
-- 
+- Test coverage reports are hard to understand 
+- Needs extra libraries to be installed
+- Needs libraries to create mocks, code coverage reports and snapshot testing
+- Mocha does not come with the React package
 
 ### Jest
 #### Pros
