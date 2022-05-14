@@ -26,3 +26,6 @@ State Management - It lets your React components read data from a Redux store, a
 JWTs are used as a secure way to authenticate users and share information.
 
 ## Mongo
+
+[Mongoose Documentation - Models](https://mongoosejs.com/docs/api/model.html#model_Model.findOneAndUpdate)  
+Performing operations on the database with mongoose.
