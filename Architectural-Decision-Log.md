@@ -332,5 +332,21 @@ The ease of access, existing knowledge base, and integration with the React envi
  * [Cucumber/Gherkin](https://cucumber.io/docs/guides/overview/)
  * [Mocha/Chai](https://mochajs.org/)
 
+# Redux File Structure
 
+### Background
+The largest hurdle to implementing Redux into applications is the boiler-plate and hyper-modularized file structure. With the classic Redux file structure, the redux components are all broken into separate files, and from there, broken down more to the domain of the content.
 
+For Example:
+![Example Redux File Structure](https://user-images.githubusercontent.com/59429284/168674810-caa38e40-5628-4df1-abc2-7e2ed92c72f4.png)
+
+### Duck Structure
+The Redux Duck file structure is a proposed solution to the hyper-modularized file structure of a traditional Redux application.
+
+In the Duck structure, all redux components belonging to a certain domain are grouped together in what is known as a duck. All actions, types, and reducers are all stored in a single file. While this can lead to many large, monolithic files, maneuvering a said files will be a great deal easier than juggling multiple files for a single domain of work.
+
+Example Duck File Structure:
+![Example Duck File Structure](https://user-images.githubusercontent.com/59429284/168676264-87bcadbc-2832-4304-b630-e0d5d3303781.png)
+
+### Conclusion
+This project has decided to transfer the existing Redux file structure to the Duck structure. The ease of understanding and development given by using the Duck structure will be very beneficial in this project.
