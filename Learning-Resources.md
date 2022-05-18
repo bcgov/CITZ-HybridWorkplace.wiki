@@ -25,6 +25,9 @@ State Management - It lets your React components read data from a Redux store, a
 [How To Use JSON Web Tokens (JWTs) in Express.js](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)  
 JWTs are used as a secure way to authenticate users and share information.
 
+[JWT Authentication | Node JS and Express tutorials for Beginners (YouTube)](https://www.youtube.com/watch?v=favjC6EKFgw&t=9s)  
+Great video to use in tandem with the first video when setting up the backend authentication.
+
 ## Mongo
 
 [Mongoose Documentation - Models](https://mongoosejs.com/docs/api/model.html#model_Model.findOneAndUpdate)  
