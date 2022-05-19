@@ -5,7 +5,8 @@ This page is to document valuable learning resources such as videos, repositorie
 [Top 4 Tactics To Keep Node.js Rockin’ in Docker by Bret Fisher](https://www.docker.com/blog/keep-nodejs-rockin-in-docker/)  
 "There’s a ton of info out there on using Node.js with Docker, but so much of it is years out of date, and I’m here to help you optimize your setups for Node.js 10+ and Docker 18.09+."  
 
-[Dockercon 2022 "Node.js in Docker examples" by Bret Fisher (GitHub Repo)](https://github.com/BretFisher/nodejs-rocks-in-docker)
+[Docker Compose Healthcheck for MongoDB](https://stackoverflow.com/questions/54384042/why-does-the-docker-compose-healthcheck-of-my-mongo-container-always-fail)  
+Used this to add a healthcheck on the mongodb conatiner so that I could wait for the database initialization/seeding to complete before starting the api container.
 
 ## GitHub
 
