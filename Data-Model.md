@@ -1,90 +1,66 @@
 [HWP Data Models](https://github.com/bcgov/CITZ-HybridWorkplace/tree/main/app/server/models)
-
+```
 ## User
 
-
 const User = new mongoose.Schema(
+  {
+    name: { type: String, required: true, unique: true },
+    email: { type: String, required: true, unique: true },
+    password: { type: String, required: true },
+    refresh_token: { type: String },
+    first_name: { type: String },
+    last_name: { type: String },
+    title: { type: String },
+    bio: { type: String },
+    communities: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "Communities",
+      },
+    ],
+  },
+  { collection: "user" }
+);
 
-	{
-		name: { type: String, required: true, unique: true },
-
-		email: { type: String, required: true, unique: true },
-
-		password: { type: String, required: true },
-
-		fullName: {type: String},
-
-		title: {type: String},
-
-		bio: {type: String},
-
-		darkMode: {type: Boolean},
-
-		communities: [{
-
-			type: mongoose.Schema.Types.ObjectId,
-
-			ref: 'Communities'}],
-
-	},
-
-	{ collection: 'user-data' }
-
-)
-
-const model = mongoose.model('UserData', User)
+const model = mongoose.model("User", User);
 
 ## Community
 
- const Community = new mongoose.Schema(
+const Community = new mongoose.Schema(
+  {
+    title: { type: String, required: true, unique: true },
+    description: { type: String },
+    creator: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
+    members: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "User",
+      },
+    ],
+    flagged: { type: Boolean },
+  },
+  { collection: "community" }
+);
 
-     {
-         title: { type: String, required: true, unique: true},
-
-         description: { type: String},
-
-         creator: { type: String},
-
-         members: [{ 
-
-             type: mongoose.Schema.Types.ObjectId,
-
-            ref: 'User'
-
-            }],
-     },
-     { collection: 'community-data' }
- )
- 
- const model = mongoose.model('CommunityData', Community)
+const model = mongoose.model("Community", Community);
 
 ## Posting
 
- const Post = new mongoose.Schema(
+const Post = new mongoose.Schema(
+  {
+    title: { type: String, required: true },
+    message: { type: String },
+    creator: { type: String },
+    community: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Community",
+    },
+    flagged: { type: Boolean },
+  },
+  { collection: "post" }
+);
 
-     {
-
-         title: { type: String, required: true},
-
-         message: { type: String},
-
-         creator: { type: String},
-
-         community: { 
-
-             type: mongoose.Schema.Types.ObjectId,
-
-            ref: 'Community'
-
-            },
-     },
-
-     { collection: 'post-data' }
-
- )
-
- 
- const model = mongoose.model('PostData', Post)
+const model = mongoose.model("Post", Post);```
 
 
 [data modeling ](https://www.mongodb.com/docs/manual/core/data-modeling-introduction/#:~:text=MongoDB%20documents%20make%20it%20possible,denormalized%20data%20model%20is%20optimal.).
