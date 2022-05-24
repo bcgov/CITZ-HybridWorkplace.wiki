@@ -12,9 +12,9 @@ Welcome to the CITZ-HybridWorkplace wiki!
         + **SCRUM Master:** Meghan Peebles
         + **Product Sponsor:** Craig Shutko
         + **Project Stakeholders:** RISE members, leadership candidates
-        + **Front Dev Team:** Abby & Jayna
-        + **Back Dev Team:** Jayna
-        + **Dev Ops:** Poornima Sivanand & Team
+        + **Front Dev Team:** Zach, Brady, Brandon, Abby & Jayna
+        + **Back Dev Team:** Zach, Brady, Brandon & Jayna
+        + **Dev Ops:** Adam Kroon, Poornima Sivanand & Team
 
 - [Project Decision Log](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Project-Decision-Log)
     -[X] Product RoadMap
@@ -35,7 +35,7 @@ Welcome to the CITZ-HybridWorkplace wiki!
 - [ ] TODO:
     - [ ]  [Front-end Dependencies]
     - [ ] [API Server Dependencies]
-    - [ ] [APIs]
+    - [X] [APIs](https://hwp-express-api-d63404-dev.apps.silver.devops.gov.bc.ca/api-docs/)
     - [ ] [Installation]
     - [ ] [Deployment]
     - [ ] [MongoDB Backup and Restore](https://github.com/bcgov/citz-HybridWorkplace/wiki/RDSI-Database-on-MongoDB)
