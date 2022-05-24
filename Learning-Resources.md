@@ -21,6 +21,9 @@ NGIИX, is a web server that can also be used as a reverse proxy, load balancer,
 [Redux for Beginners - React Redux Tutorial (YouTube)](https://www.youtube.com/watch?v=CVpUuw9XSjY)  
 State Management - It lets your React components read data from a Redux store, and dispatch actions to the store to update state.
 
+[Material UI Documentation](https://mui.com/material-ui/getting-started/usage/)
+Frontend Library - Material UI (MUI) has amazing documentation for all of their components, complete with interactive demos.
+
 ## Express + Node.JS
 
 [How To Use JSON Web Tokens (JWTs) in Express.js](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)  
