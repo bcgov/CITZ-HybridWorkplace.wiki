@@ -29,6 +29,9 @@ JWTs are used as a secure way to authenticate users and share information.
 [JWT Authentication | Node JS and Express tutorials for Beginners (YouTube)](https://www.youtube.com/watch?v=favjC6EKFgw&t=9s)  
 Great video to use in tandem with the first video when setting up the backend authentication.
 
+[Swagger (OpenAPI v3.0.0) Documentation](https://swagger.io/docs/specification/basic-structure/)  
+While swagger is extensively documented, there are different versions of swagger that can be hard to find documentation for. We are using OpenAPI v3.0.0.
+
 ## Mongo
 
 [Mongoose Documentation - Models](https://mongoosejs.com/docs/api/model.html#model_Model.findOneAndUpdate)  
