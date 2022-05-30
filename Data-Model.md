@@ -29,15 +29,16 @@ const model = mongoose.model("User", User);
 const Community = new mongoose.Schema(
   {
     title: { type: String, required: true, unique: true },
-    description: { type: String },
-    creator: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
+    description: { type: String, required: true },
+    creator: { type: String, required: true },
     members: [
       {
         type: mongoose.Schema.Types.ObjectId,
         ref: "User",
       },
     ],
-    flagged: { type: Boolean },
+    rules: { type: String, required: true },
+    tags: [{ tag: String, count: Number }],
   },
   { collection: "community" }
 );
@@ -49,13 +50,21 @@ const model = mongoose.model("Community", Community);
 const Post = new mongoose.Schema(
   {
     title: { type: String, required: true },
-    message: { type: String },
-    creator: { type: String },
-    community: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "Community",
-    },
-    flagged: { type: Boolean },
+    message: { type: String, required: true },
+    creator: { type: String, required: true },
+    community: { type: String, required: true },
+    pinned: { type: Boolean },
+    tags: [
+      {
+        tag: String,
+        taggedBy: [
+          {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "User",
+          },
+        ],
+      },
+    ],
   },
   { collection: "post" }
 );
