@@ -61,3 +61,13 @@ That's it! The rest of the configuration is already set within the repository.
 
 ## Running The Application (Docker Setup)
 TODO
+
+## Recommended Extensions
+### TODO Tree 
+- Allows for easy navigation to TODOs and FIXMEs within code
+- Highlights TODO and FIXME text
+![image](https://user-images.githubusercontent.com/59429284/171043329-d4597bb9-e73d-49fe-8432-56f793e86b73.png)
+
+### Thunder Client
+- In editor HTTP requests
+![image](https://user-images.githubusercontent.com/59429284/171043869-3195715c-823d-4420-a124-240cee1cd722.png)
