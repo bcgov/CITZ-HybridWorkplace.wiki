@@ -73,5 +73,14 @@ TODO
 ### Thunder Client
 #### Extension ID: `rangav.vscode-thunder-client`
 - In editor HTTP requests
+- Very lightweight, simple UI
 
 ![image](https://user-images.githubusercontent.com/59429284/171043869-3195715c-823d-4420-a124-240cee1cd722.png)
+
+
+### Docker
+#### Extension ID: `ms-azuretools.vscode-docker`
+- In editor view of docker images, containers, volumes, etc.
+- Allows UI viewing of docker container file structure
+
+![image](https://user-images.githubusercontent.com/59429284/171044601-b975a2e8-49b5-4eff-b58c-d347d4dae967.png)
