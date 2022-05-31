@@ -1,7 +1,7 @@
 # Wireframes: Low-Mid Fidelity
 
 - [User Features](#user-features)
-  * [U1T3.1 - Homepage (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Low-Mid-Fidelity#u1t3.1---homepage-(callout))
+  * [U1T3.1 - Homepage (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Low--Mid-Fidelity#u1t3.1---homepage-(callout))
   * [U1T3.2 - Homepage with 'Active' Search Bar (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes:-Low-Mid-Fidelity#u1t3.2---homepage-with-'active'-search-bar-(no-callout))
 - [Community/Post Features](#community-post-features)
   * [U2T3.1 - Create New Post Modal](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes:-Low-Mid-Fidelity#u2t3.1---create-new-post-modal)
