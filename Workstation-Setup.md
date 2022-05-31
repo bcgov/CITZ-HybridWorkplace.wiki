@@ -62,7 +62,7 @@ That's it! The rest of the configuration is already set within the repository.
 ## Running The Application (Docker Setup)
 TODO
 
-## Recommended Extensions
+## Recommended Extensions for VSCode
 ### TODO Tree 
 #### Extension ID: `Gruntfuggly.todo-tree`
 - Allows for easy navigation to TODOs and FIXMEs within code
