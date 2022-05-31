@@ -63,7 +63,7 @@ That's it! The rest of the configuration is already set within the repository.
 TODO
 
 ## Recommended Extensions
-### Todo Tree 
+### TODO Tree 
 #### Extension ID: `Gruntfuggly.todo-tree`
 - Allows for easy navigation to TODOs and FIXMEs within code
 - Highlights TODO and FIXME text
