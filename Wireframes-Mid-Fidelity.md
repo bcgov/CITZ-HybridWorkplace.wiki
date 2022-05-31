@@ -9,7 +9,7 @@
   * [U2T5.1 - Posts Page (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t5.1---posts-page-(callout))
   * [U2T5.2 - Posts Page (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t5.2---posts-page-(no-callout))
   * [U2T6.1 - Communities Page (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t6.1---communities-page-(callout))
-  * [U2T6.2 - Communities Page (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes:-Low-Mid-Fidelity#u2t6.2---communities-page-(no-callout))
+  * [U2T6.2 - Communities Page (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes:-Low-Mid-Fidelity#u2t6.2---communities-page-no-callout)
 
 ## User Features
 ### U1T3.1 - Homepage (Callout)
