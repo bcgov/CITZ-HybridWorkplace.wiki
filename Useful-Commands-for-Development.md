@@ -8,8 +8,14 @@ Switch to _\<branch\>_ or create new branch if branch doesn't already exist.
 Check which branch you are currently on, as well as list the other branches you have created.  
 `git branch`
 
+Rename a local branch that hasn't yet been pushed.  
+`git branch -m <new-branch-name>`
+
 Review the changes you have made to the current branch.  
 `git status`
+
+Review changes since last push, even after making commits.  
+`git log --raw`
 
 Review and compare the changes made to all files on the current branch or a specified file [file] (optional). Press enter to see more lines of the file and once done, press 'q' to exit.  
 `git diff [file]`
@@ -45,5 +51,8 @@ Switch the database to 'TheNeighborhood'
 Show collections within the database  
 `show collections`
 
-Show documents within the 'user-data' collection  
-`db.getCollection('user-data').find().pretty()`
+Show documents within the 'user' collection  
+`db.user.find().pretty()`
+
+Show documents in a collection where collection name contains a hyphen (Ex: 'user-data')  
+ `db.getCollection('user-data').find().pretty()`
