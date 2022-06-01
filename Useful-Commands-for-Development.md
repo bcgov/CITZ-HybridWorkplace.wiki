@@ -57,7 +57,7 @@ Show documents within the 'user' collection
 Show documents in a collection where collection name contains a hyphen (Ex: 'user-data')  
  `db.getCollection('user-data').find().pretty()`
 
-## Generate a JWT Secret
+## Generate Secrets for Local Development
 
 #### Run the following command in the terminal/powershell:
 ```
