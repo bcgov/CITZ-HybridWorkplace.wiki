@@ -56,3 +56,12 @@ Show documents within the 'user' collection
 
 Show documents in a collection where collection name contains a hyphen (Ex: 'user-data')  
  `db.getCollection('user-data').find().pretty()`
+
+## Generate a JWT Secret
+
+#### Run the following command in the terminal/powershell:
+```
+node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+```
+
+Copy and paste the result into your .env file.
