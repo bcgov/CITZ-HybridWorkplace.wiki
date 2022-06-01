@@ -1,5 +1,5 @@
 # Wireframes: Low-Mid Fidelity
-
+- [Preface](#preface)
 - [User Features](#user-features)
   * [U1T3.1 - Homepage (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u1t31---homepage-callout)
   * [U1T3.2 - Homepage with 'Active' Search Bar (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u1t32---homepage-with-active-search-bar-no-callout)
@@ -10,6 +10,9 @@
   * [U2T5.2 - Posts Page (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t52---posts-page-no-callout)
   * [U2T6.1 - Communities Page (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t61---communities-page-callout)
   * [U2T6.2 - Communities Page (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t62---communities-page-no-callout)
+
+## Preface
+These designs are the first iterations of the Capstone 2022 team and will be changed/improved over the course of development.
 
 ## User Features
 ### U1T3.1 - Homepage (Callout)
