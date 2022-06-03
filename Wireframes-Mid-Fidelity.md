@@ -1,8 +1,9 @@
-# Wireframes: Low-Mid Fidelity
+# Wireframes: Mid Fidelity
 - [Preface](#preface)
 - [User Features](#user-features)
   * [U1T3.1 - Homepage (Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u1t31---homepage-callout)
   * [U1T3.2 - Homepage with 'Active' Search Bar (No Callout)](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u1t32---homepage-with-active-search-bar-no-callout)
+  * [U1T5.1 - Profile Page](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u1t51---profile-page)
 - [Community/Post Features](#communitypost-features)
   * [U2T3.1 - Create New Post Modal](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t31---create-new-post-modal)
   * [U2T4.1 - Create New Community Modal](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Wireframes-Mid-Fidelity#u2t41---create-new-community-modal)
@@ -20,6 +21,9 @@ These designs are the first iterations of the Capstone 2022 team and will be cha
 
 ### U1T3.2 - Homepage with 'Active' Search Bar (No Callout)
 ![Homepage with active search bar](https://github.com/bcgov/CITZ-HybridWorkplace/blob/main/docs/homepage-with-active-searchbar.png)
+
+### U1T5.1 - Profile Page
+![Profile Page](https://github.com/bcgov/CITZ-HybridWorkplace/blob/main/docs/profile-page.png)
 
 ## Community/Post Features
 ### U2T3.1 - Create New Post Modal
