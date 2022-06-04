@@ -1,7 +1,8 @@
 [HWP Data Models](https://github.com/bcgov/CITZ-HybridWorkplace/tree/main/app/server/models)
-```
+
 ## User
 
+```
 const User = new mongoose.Schema(
   {
     username: { type: String, required: true, unique: true },
@@ -17,11 +18,12 @@ const User = new mongoose.Schema(
   },
   { collection: "user" }
 );
+```
+`const model = mongoose.model("User", User);`
 
-const model = mongoose.model("User", User);
 
 ## Community
-
+```
 const Community = new mongoose.Schema(
   {
     title: { type: String, required: true, unique: true },
@@ -50,11 +52,12 @@ const Community = new mongoose.Schema(
   },
   { collection: "community" }
 );
+```
+`const model = mongoose.model("Community", Community);`
 
-const model = mongoose.model("Community", Community);
 
 ## Post
-
+```
 const Post = new mongoose.Schema(
   {
     title: { type: String, required: true },
@@ -89,11 +92,12 @@ const Post = new mongoose.Schema(
   },
   { collection: "post" }
 );
+```
+`const model = mongoose.model("Post", Post);`
 
-const model = mongoose.model("Post", Post);
 
 ## Comment
-
+```
 const Comment = new mongoose.Schema(
   {
     message: { type: String, required: true },
@@ -125,8 +129,8 @@ const Comment = new mongoose.Schema(
   },
   { collection: "comment" }
 );
-
-const model = mongoose.model("Comment", Comment);
+```
+`const model = mongoose.model("Comment", Comment);`
 
 
 [data modeling ](https://www.mongodb.com/docs/manual/core/data-modeling-introduction/#:~:text=MongoDB%20documents%20make%20it%20possible,denormalized%20data%20model%20is%20optimal.).
