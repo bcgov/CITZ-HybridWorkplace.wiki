@@ -4,20 +4,16 @@
 
 const User = new mongoose.Schema(
   {
-    name: { type: String, required: true, unique: true },
+    username: { type: String, required: true, unique: true },
     email: { type: String, required: true, unique: true },
     password: { type: String, required: true },
-    refresh_token: { type: String },
-    first_name: { type: String },
-    last_name: { type: String },
+    refreshToken: { type: String },
+    firstName: { type: String },
+    lastName: { type: String },
     title: { type: String },
     bio: { type: String },
-    communities: [
-      {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: "Communities",
-      },
-    ],
+    registeredOn: { type: String, required: true },
+    communities: [{ type: String }],
   },
   { collection: "user" }
 );
@@ -31,6 +27,7 @@ const Community = new mongoose.Schema(
     title: { type: String, required: true, unique: true },
     description: { type: String, required: true },
     creator: { type: String, required: true },
+    createdOn: { type: String, required: true },
     members: [
       {
         type: mongoose.Schema.Types.ObjectId,
@@ -39,13 +36,24 @@ const Community = new mongoose.Schema(
     ],
     rules: { type: String, required: true },
     tags: [{ tag: String, count: Number }],
+    flags: [
+      {
+        flag: String,
+        flaggedBy: [
+          {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "User",
+          },
+        ],
+      },
+    ],
   },
   { collection: "community" }
 );
 
 const model = mongoose.model("Community", Community);
 
-## Posting
+## Post
 
 const Post = new mongoose.Schema(
   {
@@ -54,6 +62,8 @@ const Post = new mongoose.Schema(
     creator: { type: String, required: true },
     community: { type: String, required: true },
     pinned: { type: Boolean },
+    createdOn: { type: String, required: true },
+    availableTags: [String],
     tags: [
       {
         tag: String,
@@ -65,11 +75,58 @@ const Post = new mongoose.Schema(
         ],
       },
     ],
+    flags: [
+      {
+        flag: String,
+        flaggedBy: [
+          {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "User",
+          },
+        ],
+      },
+    ],
   },
   { collection: "post" }
 );
 
-const model = mongoose.model("Post", Post);```
+const model = mongoose.model("Post", Post);
+
+## Comment
+
+const Comment = new mongoose.Schema(
+  {
+    message: { type: String, required: true },
+    creator: { type: String, required: true },
+    post: { type: String, required: true },
+    community: { type: String, required: true },
+    createdOn: { type: String, required: true },
+    replyTo: { type: String },
+    hasReplies: { type: Boolean },
+    edits: [{ precursor: String, timeStamp: String }],
+    upvotes: {
+      count: Number,
+      users: [
+        {
+          type: mongoose.Schema.Types.ObjectId,
+          ref: "User",
+        },
+      ],
+    },
+    downvotes: {
+      count: Number,
+      users: [
+        {
+          type: mongoose.Schema.Types.ObjectId,
+          ref: "User",
+        },
+      ],
+    },
+  },
+  { collection: "comment" }
+);
+
+const model = mongoose.model("Comment", Comment);
 
 
 [data modeling ](https://www.mongodb.com/docs/manual/core/data-modeling-introduction/#:~:text=MongoDB%20documents%20make%20it%20possible,denormalized%20data%20model%20is%20optimal.).
