@@ -364,20 +364,23 @@ The Testing Matrix will be a checklist for all test files to follow
 - [ ] zero 
 - [ ] decimal
 - [ ] large
+
 ###strings
 - [ ] empty
 - [ ] null
 - [ ] large
 - [ ] special characters
 - [ ] link
+
 ###arrays
 - [ ] 1 value
 - [ ] multi value
 - [ ] empty
-###boolean
-- [ ] true
-- [ ] false
-###object
-- [ ] extra keys
-- [ ] missing keys
 
+###others
+- [ ] object with extra keys
+- [ ] object with missing keys
+- [ ] boolean value
+- [ ] javascript script
+- [ ] json object
+- [ ] SQL commands
