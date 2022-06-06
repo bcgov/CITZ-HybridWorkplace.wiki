@@ -358,21 +358,21 @@ This project has decided to transfer the existing Redux file structure to the Du
 The Testing Matrix will be a checklist for all test files to follow
 
 ##Testing data types on inputs
-### numbers
+### Numbers
 - [ ] positive
 - [ ] negative
 - [ ] zero 
 - [ ] decimal
 - [ ] large
 
-###strings
+### Strings
 - [ ] empty
 - [ ] null
 - [ ] large
 - [ ] special characters
 - [ ] link
 
-###arrays
+### Arrays
 - [ ] 1 value
 - [ ] multi value
 - [ ] empty
@@ -393,14 +393,14 @@ The Testing Matrix will be a checklist for all test files to follow
 - [ ] adding headers
 
 
-###For Delete Requests
+### For Delete Requests
 - [ ] does the thing to be deleted exist
 - [ ] does it exist after deletion
 - [ ] do other references to it exist
 
-###For Post Requests
+### For Post Requests
 - [ ] does the thing already exist
 - [ ] after creation does the thing exist
 
-###For Patch & Put Requests
+### For Patch & Put Requests
 - [ ] do multiple requests cause conflict
