@@ -377,10 +377,30 @@ The Testing Matrix will be a checklist for all test files to follow
 - [ ] multi value
 - [ ] empty
 
-###others
+### Others
 - [ ] object with extra keys
 - [ ] object with missing keys
 - [ ] boolean value
 - [ ] javascript script
 - [ ] json object
 - [ ] SQL commands
+
+### Headers
+- [ ] finding authorization 
+- [ ] setting authorization
+- [ ] setting content-type
+- [ ] setting accept
+- [ ] adding headers
+
+
+###For Delete Requests
+- [ ] does the thing to be deleted exist
+- [ ] does it exist after deletion
+- [ ] do other references to it exist
+
+###For Post Requests
+- [ ] does the thing already exist
+- [ ] after creation does the thing exist
+
+###For Patch & Put Requests
+- [ ] do multiple requests cause conflict
