@@ -359,25 +359,25 @@ The Testing Matrix will be a checklist for all test files to follow
 
 ##Testing data types on inputs
 ### numbers
-[] positive
-[] negative
-[] zero 
-[] decimal
-[] large
+- [ ] positive
+- [ ] negative
+- [ ] zero 
+- [ ] decimal
+- [ ] large
 ###strings
-[] empty
-[] null
-[] large
-[] special characters
-[] link
+- [ ] empty
+- [ ] null
+- [ ] large
+- [ ] special characters
+- [ ] link
 ###arrays
-[] 1 value
-[] multi value
-[] empty
+- [ ] 1 value
+- [ ] multi value
+- [ ] empty
 ###boolean
-[] true
-[] false
+- [ ] true
+- [ ] false
 ###object
-[] extra keys
-[] missing keys
+- [ ] extra keys
+- [ ] missing keys
 
