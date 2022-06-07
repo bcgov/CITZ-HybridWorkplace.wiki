@@ -354,10 +354,10 @@ Example Duck File Structure:
 This project has decided to transfer the existing Redux file structure to the Duck structure. The ease of understanding and development given by using the Duck structure will be very beneficial in this project.
 
 
-#Testing Matrix
+# Testing Matrix
 The Testing Matrix will be a checklist for all test files to follow
 
-##Testing data types on inputs
+## Testing data types on inputs
 ### Numbers
 - [ ] positive
 - [ ] negative
