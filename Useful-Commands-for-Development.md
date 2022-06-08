@@ -42,7 +42,7 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 
 If you are experiencing this error: `ERROR: for mongodb  b'i/o timeout'
 Encountered errors while bringing up the project.`  
-Run `docker-compose down` without the `-v`.  
+Run `docker-compose down -v` and then `docker-compose down` without the `-v`.  
 
 ## MongoDB Container Shell
 
