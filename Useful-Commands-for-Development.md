@@ -40,6 +40,12 @@ Stop and remove containers, networks, images, and volumes. Then create and run a
 `docker-compose down -v`  
 `docker-compose up --build`
 
+If you are experiencing this error: `ERROR: for mongodb  b'i/o timeout'
+Encountered errors while bringing up the project.`  
+Try running `docker-compose down` without the `-v`.  
+If that doesn't work, end the Docker tasks in Task Manager and restart everything.  
+Finally, if that doesn't work, a computer restart will work.
+
 ## MongoDB Container Shell
 
 In Docker Desktop, open the CLI in the mongodb container and type the following to authenticate into the mongo shell  
