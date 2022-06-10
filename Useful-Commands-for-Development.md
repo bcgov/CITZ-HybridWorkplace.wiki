@@ -17,6 +17,9 @@ Review the changes you have made to the current branch.
 Review changes since last push, even after making commits.  
 `git log --raw`
 
+Review git history, formatted and graphed.
+`git log --graph --all --topo-order --pretty='format:%h %ai %s%d (%an)`
+
 Review and compare the changes made to all files on the current branch or a specified file [file] (optional). Press enter to see more lines of the file and once done, press 'q' to exit.  
 `git diff [file]`
 
@@ -29,6 +32,16 @@ e.g. `git commit -m "Added Dockerfile to app/server (api)"`
 
 Restore _\<file\>_ after making changes to it within a branch. Lets say you changed something that broke everything and you forgot how the file was before you made changes. This command will revert the changes you made on that file.  
 `git restore <file>`
+
+### Git Squash
+Squashing is not a git command, but rather the process of combining two or more commits into one.
+Use the following command to start an _interactive_ rebase with the current branch (the -i flag makes it interactive):
+```
+git rebase -i HEAD~n
+```
+, where _n_ is equal to the number of previous commits back to include in the rebase. These are ordered chronologically with 1 being the commit before the most recent.
+
+There will be instructions within the terminal text editor that go over how to use the squash keyword. Follow these instructions to combine multiple previous commits into one.
 
 ## Docker
 
