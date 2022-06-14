@@ -353,6 +353,30 @@ Example Duck File Structure:
 ### Conclusion
 This project has decided to transfer the existing Redux file structure to the Duck structure. The ease of understanding and development given by using the Duck structure will be very beneficial in this project.
 
+# Post Tagging Vs. Voting
+## Tagging
+### Pros
+- Provides more meaningful metadata to determine content quality
+- Allows for sorting based on tag
+- Focuses on positive feedback
+
+### Cons
+- Might cause more mental overhead compared to a simple upvote or downvote
+- More complex implementation than voting
+
+## Voting
+### Pros
+- Well established convention
+- Easy to implement
+- Intuitive to most users
+
+### Cons
+- Downvoting is a negative way to communicate
+- Not meaningful metadata
+- Limited sorting capabilities
+
+### Conclusion
+Post tagging is the method that the team is taking to attach useful, user-provided metadata to posts. Tagging provides feedback that is more useful to users when determining the quality of the content in a post at a glance. It also allows for more comprehensive sorting/filtering options and search query options.
 
 # Testing Matrix
 The Testing Matrix will be a checklist for all test files to follow
