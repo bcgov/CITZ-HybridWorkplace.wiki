@@ -1,6 +1,6 @@
-**# CHALLENGE -  Users can subscribe for email digests of community posts that interest them**
-
-## ISSUE - Reputation and Voting
+**# CHALLENGE -  Allowing voting without negative reputation reducing user adoption*
+*
+## ISSUE - Voting
 
 Many similar products have the concept of voting for posts and comments. The pros and cons are discussed here:
 
@@ -18,6 +18,7 @@ Many similar products have the concept of voting for posts and comments. The pro
 ### Reference:
 [Article](https://www.businesstoday.in/magazine/features/story/reddit-powerful-tool-as-well-as-destroyer-of-reputation-59095-2016-03-03)
 
+**# CHALLENGE -  Users can subscribe for email digests of community posts that interest them**
 ## ISSUE -  How to trigger the Update Notification Frequency?
 
 The user profile is stored in the Mongodb server. One setting is "**Update Notification Frequency**".  
