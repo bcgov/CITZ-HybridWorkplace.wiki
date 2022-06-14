@@ -64,9 +64,11 @@ const Post = new mongoose.Schema(
     title: { type: String, required: true },
     message: { type: String, required: true },
     creator: { type: String, required: true },
+    creatorName: { type: String },
     community: { type: String, required: true },
     pinned: { type: Boolean },
     createdOn: { type: String, required: true },
+    commentCount: { type: Number },
     availableTags: [String],
     tags: [
       {
