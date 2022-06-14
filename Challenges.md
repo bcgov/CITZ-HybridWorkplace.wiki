@@ -6,14 +6,18 @@ Many similar products have the concept of voting for posts and comments. The pro
 
 ### Post Voting
 
-* pro
-* con
+* pro : indicates community resonance on a topic
+* con : becomes a popularity contest and can result in potential posters wishing to reduce the risk of being identified with a posting that receives a lot of downvotes
 
 ### Comment Voting
-* pro 
-* con
+* pro  : unlike post voting which is sharing a suggestion/experience within a community a comment is a reaction to that post. Allowing a vote shows the uptake in an opinion/experience 
+* con : similar to the con on a post vote, allowing voting on a comment can chill opinions that are not favourable. The aim should not be to diminish contributions.
 
 ### Recommendation:
+
+Do not allow voting on a posting as we wish to foster contributions of experiences and practices. 
+Initially allow voting on comments to gauge the impact of this. Seek user feedback for this feature.
+
 Use  tags on posts to show interest as opposed to upvoting and downvoting.
 
 Tagged posts will show higher up in the feed and users can select which tags they want to show.
