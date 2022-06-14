@@ -14,6 +14,7 @@ const User = new mongoose.Schema(
     title: { type: String },
     bio: { type: String },
     registeredOn: { type: String, required: true },
+    postCount: { type: Number },
     communities: [{ type: String }],
   },
   { collection: "user" }
