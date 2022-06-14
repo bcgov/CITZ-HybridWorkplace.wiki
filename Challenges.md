@@ -14,6 +14,14 @@ Many similar products have the concept of voting for posts and comments. The pro
 * con
 
 ### Recommendation:
+Use  tags on posts to show interest as opposed to upvoting and downvoting.
+
+Tagged posts will show higher up in the feed and users can select which tags they want to show.
+
+Why not tags and voting? 
+
+Simple is better. The user wants to see say a post that is a “Quick Read”. They select that they want to see posts with the “Quick Read” tag and the one at the top of the list is most popular based on tags (without voting). If voting was also introduced, it would add complexity and be somewhat redundant.
+
 
 ### Reference:
 [Article](https://www.businesstoday.in/magazine/features/story/reddit-powerful-tool-as-well-as-destroyer-of-reputation-59095-2016-03-03)
