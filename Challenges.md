@@ -1,4 +1,20 @@
 **# CHALLENGE -  Users can subscribe for email digests of community posts that interest them**
+
+## ISSUE - Reputation and Voting
+
+Many similar products have the concept of voting for posts and comments. The pros and cons are discussed here:
+
+### Post Voting
+
+* pro
+* con
+
+### Comment Voting
+* pro 
+* con
+
+### Recommendation:
+
 ## ISSUE -  How to trigger the Update Notification Frequency?
 
 The user profile is stored in the Mongodb server. One setting is "**Update Notification Frequency**".  
