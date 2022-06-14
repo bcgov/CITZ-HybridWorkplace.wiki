@@ -15,6 +15,9 @@ Many similar products have the concept of voting for posts and comments. The pro
 
 ### Recommendation:
 
+### Reference:
+[Article](https://www.businesstoday.in/magazine/features/story/reddit-powerful-tool-as-well-as-destroyer-of-reputation-59095-2016-03-03)
+
 ## ISSUE -  How to trigger the Update Notification Frequency?
 
 The user profile is stored in the Mongodb server. One setting is "**Update Notification Frequency**".  
