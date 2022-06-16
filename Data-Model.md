@@ -133,6 +133,17 @@ const Comment = new mongoose.Schema(
         },
       ],
     },
+    flags: [
+      {
+        flag: String,
+        flaggedBy: [
+          {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "User",
+          },
+        ],
+      },
+    ],
   },
   { collection: "comment" }
 );
