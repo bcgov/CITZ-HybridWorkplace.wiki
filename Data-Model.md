@@ -30,7 +30,10 @@ const Community = new mongoose.Schema(
     title: { type: String, required: true, unique: true },
     description: { type: String, required: true },
     creator: { type: String, required: true },
+    creatorName: { type: String },
     createdOn: { type: String, required: true },
+    latestActivity: { type: String },
+    memberCount: { type: Number },
     members: [
       {
         type: mongoose.Schema.Types.ObjectId,
