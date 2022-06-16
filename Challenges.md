@@ -1,5 +1,33 @@
-**# CHALLENGE -  Allowing voting without negative reputation reducing user adoption*
-*
+**# CHALLENGE -  Notify users via a posting digest
+
+## ISSUE - Notify frequency, and composition of message
+
+The challenge is how to structure the message body and if it is possible to merge postings into one email rather than send out a lot of messages. Is gcNotify an option?
+
+### Message composition
+
+* body
+
+standard message type
+able to merge multiple messaages
+
+* message elements
+
+sender, recipient
+topic - one line
+topic url link
+
+### investigation
+
+* gcNotify
+* alternatives
+* custom
+
+### Recommendation:
+
+https://docs.notifications.service.gov.uk/rest-api.html#architecture-for-getting-received-text-messages
+
+
 ## ISSUE - Voting
 
 Many similar products have the concept of voting for posts and comments. The pros and cons are discussed here:
