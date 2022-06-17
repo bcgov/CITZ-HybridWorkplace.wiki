@@ -52,3 +52,8 @@ To debug redux, a google chrome extension has been added to the store.js file. T
 Then set up a branch for your changes   
 git checkout  
 
+## Swagger
+
+To access the Swagger API for this application, run the application using docker-compose and then navigate to 
+
+[http://localhost:5000/api-docs](http://localhost:5000/api-docs)
