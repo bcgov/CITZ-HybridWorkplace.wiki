@@ -41,7 +41,7 @@ git rebase -i HEAD~n
 ```
 , where _n_ is equal to the number of previous commits back to include in the rebase. 
 
-Then put the commit that you want to use at the top of the list with the _pick_ keyword. Use the _s_ or _squash_ keyword on commits that you want to merge into the 'picked' commit.
+Then put the commit that you want to use at the top of the list with the _pick_ keyword in front of the commit. Use the _s_ or _squash_ keyword in front of commits that you want to merge into the 'picked' commit.
 
 ## Docker
 
