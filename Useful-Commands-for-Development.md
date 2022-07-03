@@ -39,9 +39,9 @@ Use the following command to start an _interactive_ rebase with the current bran
 ```
 git rebase -i HEAD~n
 ```
-, where _n_ is equal to the number of previous commits back to include in the rebase. These are ordered chronologically with 1 being the commit before the most recent.
+, where _n_ is equal to the number of previous commits back to include in the rebase. 
 
-There will be instructions within the terminal text editor that go over how to use the squash keyword. Follow these instructions to combine multiple previous commits into one.
+Then put the commit that you want to use at the top of the list with the _pick_ keyword. Use the _s_ or _squash_ keyword on commits that you want to merge into the 'picked' commit
 
 ## Docker
 
