@@ -45,8 +45,8 @@ const Community = new mongoose.Schema(
         ref: "User",
       },
     ],
-    rules: { type: String, required: true },
-    tags: [{ tag: String, count: Number }],
+    rules: [{ rule: String, description: String }],
+    tags: [{ tag: String, description: String, count: Number }],
     flags: [
       {
         flag: String,
