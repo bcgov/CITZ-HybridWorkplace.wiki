@@ -14,13 +14,19 @@ const User = new mongoose.Schema(
     lastName: { type: String },
     title: { type: String },
     ministry: { type: String },
-    avatar: { type: String },
+    avatar: {
+      avatarType: String,
+      image: String,
+      gradient: Boolean,
+      colors: { primary: String, secondary: String },
+    },
     bio: { type: String },
     registeredOn: { type: String, required: true },
     communities: [{ community: String, engagement: Number }],
     notificationFrequency: { type: String },
     isInMailingList: { type: Boolean },
     interests: [String],
+    darkMode: { type: String },
   },
   { collection: "user" }
 );
