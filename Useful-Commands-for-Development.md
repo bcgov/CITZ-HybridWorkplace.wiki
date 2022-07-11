@@ -43,6 +43,9 @@ git rebase -i HEAD~n
 
 Then put the commit that you want to use at the top of the list with the _pick_ keyword in front of the commit. Use the _s_ or _squash_ keyword in front of commits that you want to merge into the 'picked' commit.
 
+### Removing files from a branch that you didn't mean to commit
+Use the command `git checkout main <file>` and then commit the changes. This will revert the file back to its state in main.  
+
 ## Docker
 
 Build a single docker image based on the Dockerfile within your current directory. Then run the container.  
