@@ -64,6 +64,21 @@ const Community = new mongoose.Schema(
         ],
       },
     ],
+    moderators: [
+      {
+        userId: String,
+        name: String,
+        username: String,
+        permissions: [String],
+      },
+    ],
+    kicked: [
+      {
+        userId: String,
+        period: String,
+        periodEnd: String,
+      },
+    ],
   },
   { collection: "community" }
 );
@@ -85,6 +100,7 @@ const Post = new mongoose.Schema(
     createdOn: { type: String, required: true },
     commentCount: { type: Number },
     availableTags: [String],
+    hidden: { type: Boolean },
     tags: [
       {
         tag: String,
@@ -125,6 +141,7 @@ const Comment = new mongoose.Schema(
     post: { type: String, required: true },
     community: { type: String, required: true },
     createdOn: { type: String, required: true },
+    hidden: { type: Boolean },
     replyTo: { type: String },
     hasReplies: { type: Boolean },
     edits: [{ precursor: String, timeStamp: String }],
