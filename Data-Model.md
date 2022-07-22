@@ -9,6 +9,7 @@ const User = new mongoose.Schema(
     email: { type: String, required: true, unique: true },
     password: { type: String },
     refreshToken: { type: String },
+    role: { type: String },
     postCount: { type: Number },
     firstName: { type: String },
     lastName: { type: String },
@@ -22,7 +23,7 @@ const User = new mongoose.Schema(
     },
     bio: { type: String },
     registeredOn: { type: String, required: true },
-    communities: [{ community: String, engagement: Number }],
+    communities: [{ community: String, engagement: Number, removed: Boolean }],
     notificationFrequency: { type: String },
     isInMailingList: { type: Boolean },
     interests: [String],
@@ -44,6 +45,7 @@ const Community = new mongoose.Schema(
     creatorUsername: { type: String },
     createdOn: { type: String, required: true },
     latestActivity: { type: String },
+    removed: { type: Boolean },
     memberCount: { type: Number },
     members: [
       {
@@ -58,8 +60,7 @@ const Community = new mongoose.Schema(
         flag: String,
         flaggedBy: [
           {
-            type: mongoose.Schema.Types.ObjectId,
-            ref: "User",
+            type: String,
           },
         ],
       },
@@ -101,6 +102,7 @@ const Post = new mongoose.Schema(
     commentCount: { type: Number },
     availableTags: [String],
     hidden: { type: Boolean },
+    removed: { type: Boolean },
     tags: [
       {
         tag: String,
@@ -117,8 +119,7 @@ const Post = new mongoose.Schema(
         flag: String,
         flaggedBy: [
           {
-            type: mongoose.Schema.Types.ObjectId,
-            ref: "User",
+            type: String,
           },
         ],
       },
@@ -142,6 +143,7 @@ const Comment = new mongoose.Schema(
     community: { type: String, required: true },
     createdOn: { type: String, required: true },
     hidden: { type: Boolean },
+    removed: { type: Boolean },
     replyTo: { type: String },
     hasReplies: { type: Boolean },
     edits: [{ precursor: String, timeStamp: String }],
@@ -168,8 +170,7 @@ const Comment = new mongoose.Schema(
         flag: String,
         flaggedBy: [
           {
-            type: mongoose.Schema.Types.ObjectId,
-            ref: "User",
+            type: String,
           },
         ],
       },
