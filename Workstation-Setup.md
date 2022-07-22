@@ -2,8 +2,10 @@
 This section will help you set up your workstation to run and work on the application.
 
 **Download the following programs:**
-1. **Git Bash** within the Git Installer from [download links here](https://git-scm.com/downloads).
-2. **Docker Desktop** (Create and select free account) from [download link here](https://www.docker.com/get-started/).
+1. [Git Bash](https://git-scm.com/downloads): Included with the installation of Git.
+2. [NodeJS](https://nodejs.org/en/download/)
+3. [Docker Desktop](https://www.docker.com/get-started/): Accounts are free but not required.
+4. [Visual Studio Code](https://code.visualstudio.com/download) (VSCode) or another editor of your choice.
 
 Create a [GitHub](https://github.com/) account if you don't already have one. 
 
@@ -58,9 +60,44 @@ This guide is only for the **Visual Studio Code IDE**. The combination of [ESLin
 
 That's it! The rest of the configuration is already set within the repository.
 
+## Visual Studio Code Installation
+Visual Studio Code has been the editor of choice for this project. 
 
-## Running The Application (Docker Setup)
-TODO
+There is nothing specific about it that would keep you from using other software, but all other instructions are made with VSCode in mind.
+
+### Installation
+1. From the [downloads page](https://code.visualstudio.com/download), select the installer that matches your operating system.
+2. Once downloaded, start the installer and follow the instructions. There is no need to change the default installation settings.
+3. After installation is complete, you are ready to start VSCode and open the folder you cloned with Git in a previous instruction.
+
+
+## NodeJS Installation
+This application uses NodeJS to run certain components and to manage library packages. 
+
+It is required for any development purposes but not to run the production-only version of the Docker containers.
+### Installation
+1. From the [NodeJS](https://nodejs.org/en/download/) downloads page, select the download that matches your operating system. For Windows, you will most likely want the 64-bit .msi installer.
+2. Once downloaded run the installer and follow the instructions. There is no need to change the default installation settings.
+3. After installation, you can verify Node is on your system by using the `node -v` command. If installed correctly, it should report the version of Node installed like so: `v16.15.1`, although the version may be different.
+
+For instructions on how to use Node with this project, see the [Development & Deployment](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Development-&-Deployment) article.
+
+##  Docker Installation
+To run this application in a containerized format, Docker needs to be available on your system.
+
+We recommend simply installing [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+If you are using Linux, you may prefer to simply install a CLI version via your package manager.
+
+### Installation
+
+ 1. From the [Docker Desktop](https://www.docker.com/products/docker-desktop/) site, select the installer that matches your operating system (Windows, Mac, or Linux), and start the installer.
+ 2. Follow the instructions provided by the installer. If you're using Windows, opt to use the **WSL 2** backend instead of Hyper-V when given the option.
+ 3. (Windows) If you do not have WSL 2 installed, follow [these instructions](https://docs.microsoft.com/en-us/windows/wsl/install) from Microsoft.
+ 4. After the installation is complete, it is recommended to restart your computer.
+ 5. Before running Docker commands, start Docker Desktop.
+
+Related commands for starting this application with Docker can be found on the [Development & Deployment](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Development-&-Deployment) article and the [Useful Commands for Deployment](https://github.com/bcgov/CITZ-HybridWorkplace/wiki/Useful-Commands-for-Development) article.
 
 ## Recommended Extensions for VSCode
 ### TODO Tree 
