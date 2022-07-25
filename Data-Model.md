@@ -40,6 +40,7 @@ const Community = new mongoose.Schema(
   {
     title: { type: String, required: true, unique: true },
     description: { type: String, required: true },
+    resources: { type: String },
     creator: { type: String, required: true },
     creatorName: { type: String },
     creatorUsername: { type: String },
