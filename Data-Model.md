@@ -57,6 +57,8 @@ const Community = new mongoose.Schema(
     ],
     rules: [{ rule: String, description: String }],
     tags: [{ tag: String, description: String, count: Number }],
+    flagCount: { type: Number },
+    latestFlagTimestamp: { type: String },
     flags: [
       {
         flag: String,
@@ -116,6 +118,8 @@ const Post = new mongoose.Schema(
         ],
       },
     ],
+    flagCount: { type: Number },
+    latestFlagTimestamp: { type: String },
     flags: [
       {
         flag: String,
@@ -167,6 +171,8 @@ const Comment = new mongoose.Schema(
         },
       ],
     },
+    flagCount: { type: Number },
+    latestFlagTimestamp: { type: String },
     flags: [
       {
         flag: String,
